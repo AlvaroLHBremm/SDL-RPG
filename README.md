@@ -12,6 +12,7 @@ Arquitetura e funcionalidades
 * Interface gráfica: Implementação de elementos de interface, incluindo minimapa e botões.
 * Entrada de dados: Processamento de eventos de mouse e teclado por meio da biblioteca SDL3.
 * Gerenciamento de recursos: Organização e controle do ciclo de vida de texturas e outros recursos gráficos em C++.
+* Motor gráfico: Classes personalizadas para gerenciamento de texturas staticas animadas.
 
 ## Video
 https://github.com/user-attachments/assets/69638de6-01cf-4bac-bb63-e379d0ba5174
