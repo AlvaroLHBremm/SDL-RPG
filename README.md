@@ -1,4 +1,4 @@
-# SDL-Game (Em desenvolvimento)
+# RPG isométrico - (Em desenvolvimento)
 
 Desenvolvimento de um jogo estilo RPG isometrico utilizando a biblioteca SDL3 o qual oferece acesso de baixo nível a áudio, entrada de dados, janelas e gráficos.
 
