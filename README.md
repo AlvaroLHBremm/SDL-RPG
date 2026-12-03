@@ -13,6 +13,7 @@ Arquitetura e funcionalidades
 * Entrada de dados: Processamento de eventos de mouse e teclado por meio da biblioteca SDL3.
 * Gerenciamento de recursos: Organização e controle do ciclo de vida de texturas e outros recursos gráficos em C++.
 * Motor gráfico: Classes personalizadas para gerenciamento de texturas staticas animadas.
+* Motor de jogo: Controle da frequência do loop principal (fps) e tempo baseado em *delta time* em tempo real.
 
 ## Video
 https://github.com/user-attachments/assets/69638de6-01cf-4bac-bb63-e379d0ba5174
