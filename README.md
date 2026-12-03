@@ -5,6 +5,7 @@ Desenvolvimento de um jogo estilo RPG isometrico utilizando a biblioteca SDL3 o 
 ##Arquitetura
 * Mapas salvos em arquivos.
 * Interface gráfica de usuario.
+* Motor gráfico
 * Gerenciamento de entrada de dados.
 * RAII
 
