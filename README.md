@@ -1,6 +1,7 @@
 # *RPG Isométrico* - (Em desenvolvimento)
 <div style="padding: 0;">
-    <img src="https://skillicons.dev/icons?i=cpp,eclipse,sdl" height="50px"/>
+    <img src="https://skillicons.dev/icons?i=cpp,eclipse" height="50px"/>
+    <img src="https://skills.syvixor.com/api/icons?i=sdl" height="50px">
 </div><br>
 
 Desenvolvimento de um jogo de estilo RPG isometrico em C++ , utilizando a biblioteca SDL3 para gerenciamento de janelas, renderização gráfica e entrada de dados.
