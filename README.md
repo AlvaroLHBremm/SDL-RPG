@@ -11,10 +11,9 @@ Arquitetura e funcionalidades
 * Câmera: Posicionamento, deslocamento, zoom e conversão entre coordenadas do mapa e da tela.
 * Interface gráfica: Implementação de elementos de interface, incluindo minimapa e botões.
 * Entrada de dados: Processamento de eventos de mouse e teclado por meio da biblioteca SDL3.
-* Gerenciamento de recursos: Organização e controle do ciclo de vida de texturas e outros recursos gráficos em C++.
-* Gerenciamento gráfico: Classes personalizadas para gerenciamento de texturas staticas animadas.
-* Gerenciamento de FPS: Controle da frequência do loop principal (FPS) e tempo baseado em *delta time* em tempo real. A velocidade do jogo não depende do FPS.
-* Log: Sistema de logs com tag personalizadas para depuramento em tempo real.
+* Gerenciamento de recursos: Classes personalizadas para organização e controle do ciclo de vida de texturas estáticas e animadas.
+* Controle de FPS e delta time: Limitação configurável da taxa de quadros e atualização da lógica do jogo com base no tempo decorrido, independentemente da frequência de renderização.
+* Sistema de logs: Registro de eventos e mensagens de diagnóstico com níveis de severidade e tags personalizadas para depuração em tempo de execução.
 
 ## Video
 https://github.com/user-attachments/assets/69638de6-01cf-4bac-bb63-e379d0ba5174
