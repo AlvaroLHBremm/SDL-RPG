@@ -1,6 +1,6 @@
 # *RPG Isométrico* - (Em desenvolvimento)
 <div style="padding: 0;">
-    <img src="https://skillicons.dev/icons?i=cpp,eclipse" height="50px"/>
+    <img src="https://skillicons.dev/icons?i=cpp,eclipse,cmake" height="50px"/>
     <img src="https://skills.syvixor.com/api/icons?i=sdl" height="50px">
 </div><br>
 
